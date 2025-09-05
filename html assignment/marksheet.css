@@ -1,0 +1,85 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(to bottom, #f2f9ff, #e6f2ff);
+}
+.marksheet {
+  width: 950px;
+  margin: 20px auto;
+  padding: 20px;
+  background: #fff;
+  border: 2px solid #444;
+  position: relative;
+  box-shadow: 0px 0px 15px rgba(0,0,0,0.2);
+}
+.marksheet::before {
+  content: "";
+  background: url(download.jpeg) no-repeat center;
+  background-size: 350px;
+  opacity: 0.1;
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+}
+.header {
+  text-align: center;
+  border-bottom: 2px solid #000;
+  padding-bottom: 10px;
+}
+.header img {
+  width: 80px;
+  position: absolute;
+  top: 20px;
+  left: 20px;
+}
+.photo {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  border: 2px solid #000;
+  width: 100px;
+  height: 120px;
+  object-fit: cover;
+}
+h2 {
+  margin: 0;
+  color: #900;
+}
+h3 {
+  margin: 0;
+  color: #444;
+}
+.details {
+  margin-top: 20px;
+  font-size: 14px;
+}
+.details table {
+  width: 100%;
+  border-collapse: collapse;
+}
+.details th, .details td {
+  text-align: left;
+  padding: 5px;
+}
+.marks-table, .performance-table {
+  margin-top: 20px;
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 12px;
+}
+.marks-table th, .marks-table td {
+  border: 1px solid #000;
+  padding: 6px;
+  text-align: center;
+}
+.marks-table th , .performance-table {
+  background: #cce5ff;
+}
+.footer {
+  margin-top: 30px;
+  text-align: center;
+  font-size: 14px;
+}
